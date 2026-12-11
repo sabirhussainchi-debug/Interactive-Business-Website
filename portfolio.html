@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo">Devixo Solutions</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html" class="active">Portfolio</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-controls">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Dark Mode">🌙</button>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Featured Projects</h2>
+      <p class="section-subtitle">Browse recent case studies using the interactive slider below.</p>
+
+      <div class="slider-container">
+        <div class="slides" id="slides">
+  <div class="slide">
+    <img src="images/project 2.jpeg" alt="MileFlow – Track Your Journey, Smartly" />
+    <h3>MileFlow – Track Your Journey, Smartly</h3>
+    <p>Smart travel tracking mobile app that monitors GPS trips, logs fuel costs, and predicts vehicle maintenance.</p>
+  </div>
+  <div class="slide">
+    <img src="images/project 3.jpeg" alt="InspectX – Asset Inspection Management System" />
+    <h3>InspectX – Asset Inspection Management System</h3>
+    <p>Intelligent enterprise platform for QR-based asset tracking, safety inspections, and automated HSE reporting.</p>
+  </div>
+  <div class="slide">
+    <img src="images/project 1.jpeg" alt="Pharmacy Pro – Pharmacy Management System" />
+    <h3>Pharmacy Pro – Pharmacy Management System</h3>
+    <p>Smart pharmacy management platform for medicine inventory, POS billing, low-stock alerts, and sales analytics.</p>
+  </div>
+</div>
+        <button class="slider-btn prev-btn" id="prevSlide" aria-label="Previous Project">❮</button>
+        <button class="slider-btn next-btn" id="nextSlide" aria-label="Next Project">❯</button>
+      </div>
+    </div>
+  </section>
+
+  <button id="scrollTopBtn" title="Back to top">↑</button>
+
+  <footer>
+    <p>&copy; 2026 TechFlow. All rights reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
