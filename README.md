@@ -56,4 +56,4 @@ Open the project folder and double-click index.html to launch it in any web brow
 
 🌍 Live Demo
 
-Live Website: [Insert Your Deployed Netlify or GitHub Pages URL Here]
+Live Website: https://classy-capybara-a07afd.netlify.app/
